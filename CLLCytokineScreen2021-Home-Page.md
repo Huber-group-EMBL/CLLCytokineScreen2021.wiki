@@ -4,7 +4,7 @@ Welcome to the CLLCytokineScreen2021 wiki!
 In this repository, we present the complete analysis and associated datasets of the Drug-Cytokine Combinatorial Screen project and source code for the paper. The repository contains everything required to reproduce the seven figures of the paper:   
    
 
-_**Combinatorial drug-microenvironment interaction mapping reveals cell-extrinsic drug resistance mechanisms and clinically relevant patient subgroups in CLL**_   
+_**Drug-microenvironment perturbations reveal resistance mechanisms and prognostic subgroups in CLL**_   
      
 _Peter-Martin Bruch\*, Holly A. R. Giles\*, Carolin Kolb, Sophie A. Herbst, Tina Becirovic, Tobias Roider, Junyan Lu, Sebastian Scheinost, Lena Wagner, Jennifer Huellein, Ivan Berest, Mark Kriegsmann, Katharina Kriegsmann, Christiane Zgorzelski, Peter Dreger, Judith B. Zaugg, Carsten Müller-Tidow, Thorsten Zenz, Wolfgang Huber\*, Sascha Dietrich\*_
 
