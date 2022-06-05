@@ -20,31 +20,12 @@ The data can also be explored interactively via the online [shiny app](https://w
 
 Further details on the contents of this repository: 
 
-
-
-
-
-
-
-[diffTF_ibet.RData](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/diffTF_ibet.RData)
-
-[diffTF_wochr12.RData](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/diffTF_wochr12.RData)
-
-[diffTF_wochr12_big.RData](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/diffTF_wochr12_big.RData)
-
-[fig3_data_for_lassoplots.RData](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/fig3_data_for_lassoplots.RData)
-
-[multinominal_regression_Clusters_Fig2D.RData](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/multinominal_regression_Clusters_Fig2D.RData)
-
-
 | Folder | Contains |
 | ------ | ------ |
 | [R](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/tree/main/R) | [`themes_colors.R`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/R/themes_colors.R) : all themes and colour schemes used in figures |
 | [data](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/tree/main/data) | [`BIGCLL52.SPIB.output.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/BIGCLL52.SPIB.output.RData): tibble with log2 fold changes and associated p values for each Spi-B binding motif|
 |  | [`CLL_PD.Rdata`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/CLL_PD.Rdata): tibble containing proliferative drive measurements for CLL samples in screen  |
 |  |[`Heatmap_clusters.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/Heatmap_clusters.RData): tibble with patient IDs and their assigned cluster |
-|  | |
-|  | |
 |  | [`IbrSTAT6iComb.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/IbrStat6iComb.RData): tibble containing viability data for samples  treated with Ibrutinib + IL4 + STAT6 inhibitor |
 |  | [`LDT.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/LDT.RData): tibble containing lymphocyte doubling times for selected patients 
 |  | [`cytReceptors.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/cytReceptors.RData): tibble containing EnsemblIDs for receptors of stimuli used in screen |
@@ -54,12 +35,17 @@ Further details on the contents of this repository:
 |  | [`dds_smp_full.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/dds_smp_full.RData): Larger DeseqDataset containing RNA count data, and associated meta data for all available patient samples|
 |  | [`df.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/df.RData) : tibble containing viability data from Combinatorial Screen|
 |  | [`diffTF_Beekman.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/diffTF_Beekman.RData): tibble containing diffTF weighted mean difference values for TFs, calculated using CLL ATACseq samples from Beekman et al 2018 |
+|  |[`diffTF_ibet.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/diffTF_ibet.RData): tibble containing diffTF weighted mean difference values for TFs, comparing 4 IBET-762 and DMSO treated CLL samples |
 |  | [`diffTF_large.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/diffTF_large.RData): tibble containing diffTF weighted mean difference values for 636 TFs, calculated using 9 trisomy 12 versus 43 non-trisomy 12 CLL ATACseq samples |
 |  | [`diffTF_small.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/diffTF_small.RData): tibble containing diffTF weighted mean difference values for 636 TFs, calculated using 2 trisomy 12 versus 2 non-trisomy 12 CLL ATACseq samples |
 |  | [`diffTF_ibet.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/diffTF_ibet.RData): tibble containing diffTF weighted mean difference values, calculated using 4 control versus 4 IBET-762 treated CLL ATACseq samples |
+|  |[`diffTF_wochr12.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/diffTF_wochr12.RData): tibble containing diffTF weighted mean difference values, calculated using 2 trisomy 12 and 2 non-trisomy CLL ATACseq samples, without including peaks on chr 12 |
+|  | [`diffTF_wochr12_big.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/diffTF_wochr12_big.RData): tibble containing diffTF weighted mean difference values, calculated using 9 trisomy 12 and 43 non-trisomy CLL ATACseq samples (from Rendeiro et al. 2016), without including peaks on chr 12|
 |  | [`drugs.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/drugs.RData): tibble containing meta data on all drugs in screen |
+|  |[`fig3_data_for_lassoplots.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/fig3_data_for_lassoplots.RData): data for reusing figure 3 analysis in appendix|
 |  | [`ihc_patient_data.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/ihc_patient_data.RData): 596 x 7 tibble containing IHC staining intensities forpIRAK4, pSTAT6 and STAT6 staining in CLL and healthy tissue  |
 |  | [`ihc_surv_data.RData`](https://git.embl.de/giles/cllcytokinescreen2021/-/blob/master/data/ihc_surv_data.RData): 200 x 15 tibble containing IHC staining intensities for pIRAK4, pSTAT6 and STAT6 staining in CLL and healthy tissue, along with meta data (including clinical outcomes) on each patient sample |
+|  | [`multinominal_regression_Clusters_Fig2D.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/revisions/data/multinominal_regression_Clusters_Fig2D.RData):Data from figure 2 analysis to reuse in Appendix |
 |  | [`patMeta.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/patMeta.RData): tibble containing all patient genetic data |
 |  | [`survT.RData`](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/blob/main/data/survT.RData): tibble containing disease progression data for patients in screen  |
 | [inst/doc](https://github.com/Huber-group-EMBL/CLLCytokineScreen2021/tree/main/inst/doc) | Contains all HTML files generated by running `.Rmd` files in `vignettes/src` |
